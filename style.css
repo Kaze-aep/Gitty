@@ -1,0 +1,17 @@
+.guy:hover {
+  color: blue;
+  font-size: 70px;
+  animation: ease-in-out;
+  transition: all 0.5s;
+
+}
+.guy{
+  color: red;
+  text-align: center;
+  
+}
+.guy:first-letter {
+  color: green;
+  font-size: 50px;
+
+}

@@ -1,0 +1,19 @@
+
+.fish2{
+    color: gold;
+    background-color: black;
+    border-radius: 6px;
+    padding: 6px    ;
+}
+.fish:hover,.fish2:hover{
+    color: white;
+    background-color: red   ;
+
+}
+.bg{
+    background-color: rgba(208, 243, 255, 0.584);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow:  16px 16px rgba(255, 89, 0, 0.08);
+  margin-right: 0px;
+}
